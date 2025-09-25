@@ -1,0 +1,2 @@
+WINDOWS = "windows"
+MAC="darwin"
